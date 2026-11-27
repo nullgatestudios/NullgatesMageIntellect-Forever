@@ -1,0 +1,5 @@
+<Bindings>
+    <!-- Secure click bindings -->
+    <Binding name="CLICK NullgatesMageIntellectTopUp:LeftButton" header="NULLGATESMAGEINTELLECT"/>
+    <Binding name="CLICK NullgatesMageIntellectArmor:LeftButton"/>
+</Bindings>
